@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    padding: 20px;
+    background-color: aqua;
+}
+nav{
+    padding: 10px;
+    background-color: green;
+}
+content{
+    width: 50%;
+    height: 300px;
+    background-color: #cccc;
+    float: left;
+}
+aside{
+    width: 50%;
+    height: 300px;
+    background-color: palevioletred ;
+    float: left;
+}
+footer{
+    background-color: blueviolet;
+    padding: 10px;
+    clear: both;
+}
+@media screen and (max-width:376px) {
+    body{
+        display: block;
+    }
+    content{
+        background-color: #ffe600cc;
+        width: 100%;
+    }
+    aside{
+        background-color: rgb(255, 0, 85);
+        width: 100%;
+    }
+    footer{
+        display: none;
+    }
+}

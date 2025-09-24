@@ -1,0 +1,126 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Kanit",sans-serif;
+}
+.nav{
+    display: flex;
+    background-color: #3B281A;
+    color: white;
+    border-radius: 100px;
+    margin: 2%;
+}
+.nav ul{
+    display: flex;
+    
+    list-style-type: none;
+}
+.nav li a{
+    width: 100%;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap; /*ไม่ให้ข้อความตก*/
+    
+}
+.nav li{
+    width: 100%;
+    margin-top: 5%;
+    margin-right: 30%;
+}
+.nav img{
+    margin-left: 2%;
+    margin-right: 2%;
+}
+.header{
+    background-image: url('../img/header.png');
+    background-position: center;
+    background-size: cover;
+    text-align: left;
+    color: #3B281A;
+    font-size: 150%;
+    padding: 3%;
+    margin: 0 2%;
+    border-radius: 1em;
+    
+}
+.btn{
+    text-decoration: none;
+    background-color: #3B281A;
+    color: white;
+    font-weight: 300;
+    padding: 0.5% 2%;
+    font-size: 75%;
+    border-radius: 100em;
+    transition: all 1s ease;
+}
+.btn:hover{
+    background-color: #3b281ab6;
+}
+.topic{
+    margin-bottom: 4%;
+    line-height: 1.5em;
+}
+.intro{
+    margin: 5% 5%;
+    text-indent: 2em;
+}
+.intro p{
+    margin: 0 2%;
+}
+.content {
+    padding: 4%;
+    margin: 4%;
+    display: flex;
+    
+}
+.one{
+    background-color: #7300FF;
+    margin: 2%;
+    padding: 0;
+    max-width: 30%;
+    border-radius: 2em;
+}
+.one h1{
+    font-size: 120%;
+    color: #7300FF;
+    background-color: #ffffff;
+    padding: 5%;
+    border-radius: 1em 1em 0 0;
+    position: relative;
+    top: -3%;
+}
+.one p{
+    padding: 0 10%;
+    color: #ffffff;
+}
+.two p{
+    padding: 0 10%;
+    color: #7300FF;
+}
+.two{
+    background-color: white;
+    margin: 2%;
+    padding: 0;
+    max-width: 30%;
+    border-radius: 2em;
+}
+.two h1{
+    color: white;
+    background-color: #7300FF;
+    font-size: 120%;
+    padding: 5%;
+    border-radius: 1em 1em 0 0;
+    position: relative;
+    top: -3%;
+}
+.content2 {
+    padding: 4%;
+    margin: 0 4%;
+    display: flex;
+    
+}
+.real{
+    background-color: #FFD033;
+    margin: 4%;
+    border-radius: 2em;
+}
